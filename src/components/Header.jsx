@@ -8,7 +8,7 @@ const Header = ({ onTrain, isTraining }) => {
         <button
           onClick={onTrain}
           disabled={isTraining}
-          className={`flex items-center gap-2 px-4 py-2 text-sm font-medium text-blue-600 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors ${
+          className={`flex items-center gap-2 px-4 py-2 text-sm -mt-5 font-medium text-blue-600 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors ${
             isTraining ? "opacity-50 cursor-not-allowed" : ""
           }`}
         >
@@ -18,7 +18,7 @@ const Header = ({ onTrain, isTraining }) => {
       </div>
 
       <h1 className="text-3xl md:text-4xl font-bold text-gray-800 mb-2">
-        AI-Based Fake News Detection System for Language Using Natural
+        AI-Based Tamil Fake News Detection System for Language Using Natural
         Language Processing
       </h1>
       <h2 className="text-xl text-blue-600 font-medium">
